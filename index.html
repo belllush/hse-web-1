@@ -5,12 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Я — студент ВШЭ</title>
   <link rel="stylesheet" href="style.css">
+  <style>
+    .intro p::first-letter {
+      color: #254667;
+      font-weight: bold;
+    }
+
+    figcaption {
+      margin-top: 6px;
+    }
+  </style>
 </head>
 <body>
   <header>
     <h1>Я — студент ВШЭ</h1>
     <nav aria-label="Основная навигация">
-      <a href="index.html" aria-current="page">Главная</a> |
+      <a href="index.html" aria-current="page">Главная</a>
       <a href="feedback.html">Обратная связь</a>
     </nav>
   </header>
@@ -18,9 +28,9 @@
 
   <main>
     <article>
-      <section>
+      <section class="intro">
         <h2>Об учёбе</h2>
-        <p>Я учусь в ВШЭ. Сейчас на курсе <em>«Веб-программирование»</em> мы разбираем,
+        <p style="margin-bottom: 10px;">Я учусь в ВШЭ. Сейчас на курсе <em>«Веб-программирование»</em> мы разбираем,
           как устроены сайты. В этом задании я делаю <strong>две страницы</strong>
           и связываю их обычными ссылками.</p>
 
@@ -42,7 +52,7 @@
         </ul>
 
         <table>
-          <caption>Пример учебной недели</caption>
+          <caption style="text-align: left;">Пример учебной недели</caption>
           <thead>
             <tr><th scope="col">День</th><th scope="col">Задача</th></tr>
           </thead>
@@ -60,14 +70,14 @@
       <details>
         <summary>Зачем нужны подписи к полям?</summary>
         <p>Тег <code>&lt;label&gt;</code> связывает подпись с полем. Например, можно нажать
-          на слово <mark>«Имя»</mark>, чтобы поставить курсор в поле.</p>
+          на слово <mark class="term" style="background-color: lightblue;">«Имя»</mark>, чтобы поставить курсор в поле.</p>
       </details>
     </aside>
   </main>
   <hr>
 
   <footer>
-    <p><small>Домашнее задание № 1 по веб-программированию</small></p>
+    <p><small>Домашнее задание № 2 по веб-программированию</small></p>
   </footer>
 </body>
 </html>
