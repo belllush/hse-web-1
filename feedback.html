@@ -5,12 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Обратная связь</title>
   <link rel="stylesheet" href="style.css">
+  <style>
+    #status {
+      color: #235740;
+      font-weight: bold;
+    }
+
+    legend {
+      font-weight: bold;
+    }
+  </style>
 </head>
 <body>
   <header>
     <h1>Обратная связь</h1>
     <nav aria-label="Основная навигация">
-      <a href="index.html">Главная</a> |
+      <a href="index.html">Главная</a>
       <a href="feedback.html" aria-current="page">Обратная связь</a>
     </nav>
   </header>
@@ -19,7 +29,7 @@
   <main>
     <section>
       <h2>Оставьте отзыв</h2>
-      <p>Это учебная форма. Можно ввести тестовые данные и проверить заполнение полей.</p>
+      <p style="color: #506172;">Это учебная форма. Можно ввести тестовые данные и проверить заполнение полей.</p>
 
       <form method="post"
         onsubmit="event.preventDefault(); document.getElementById('status').textContent = 'Форма заполнена.';"
@@ -57,7 +67,7 @@
 
         <p>
           <label for="message">Сообщение</label><br>
-          <textarea id="message" name="message" rows="4" cols="35" required></textarea>
+          <textarea id="message" name="message" rows="4" cols="35" style="width: 100%;" required></textarea>
         </p>
         <p><label><input type="checkbox" name="reply"> Можно ответить на указанный адрес</label></p>
         <button type="submit">Проверить форму</button>
@@ -69,7 +79,7 @@
   <hr>
 
   <footer>
-    <p><small>Домашнее задание № 1 по веб-программированию</small></p>
+    <p><small>Домашнее задание № 2 по веб-программированию</small></p>
   </footer>
 </body>
 </html>
