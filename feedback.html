@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Обратная связь</title>
   <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
   <style>
     #status {
       color: #235740;
@@ -31,9 +32,7 @@
       <h2>Оставьте отзыв</h2>
       <p style="color: #506172;">Это учебная форма. Можно ввести тестовые данные и проверить заполнение полей.</p>
 
-      <form method="post"
-        onsubmit="event.preventDefault(); document.getElementById('status').textContent = 'Форма заполнена.';"
-        onreset="document.getElementById('status').textContent = '';">
+      <form id="feedback-form" method="post">
         <fieldset>
           <legend>Данные для отзыва</legend>
           <p>
@@ -79,7 +78,7 @@
   <hr>
 
   <footer>
-    <p><small>Домашнее задание № 2 по веб-программированию</small></p>
+    <p><small>Домашнее задание № 3 по веб-программированию</small></p>
   </footer>
 </body>
 </html>
