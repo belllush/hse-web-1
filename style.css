@@ -12,6 +12,7 @@ body {
 header {
   position: sticky;
   top: 0;
+  z-index: 1;
   padding: 10px 0;
   background-color: #f4f7fa;
 }
@@ -126,6 +127,49 @@ button {
 button[type="submit"] {
   color: white;
   background-color: #254667;
+}
+
+#campus-map {
+  height: 320px;
+  background-color: #e3edf6;
+}
+
+#chat-messages {
+  max-height: 230px;
+  overflow: auto;
+  padding: 0;
+  list-style: none;
+}
+
+#chat-messages:empty {
+  display: none;
+}
+
+#chat-messages li {
+  margin: 6px 0;
+  padding: 6px 8px;
+  overflow-wrap: anywhere;
+  background-color: #f4f7fa;
+}
+
+#chat-messages audio {
+  display: block;
+  max-width: 100%;
+  margin: 4px 0;
+}
+
+#chat-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+#voice-status:not(:empty) {
+  margin-top: 6px;
 }
 
 @media only screen and (max-width: 600px) {
