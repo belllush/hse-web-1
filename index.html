@@ -4,7 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Я — студент ВШЭ</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ol@10.11.0/ol.css">
   <link rel="stylesheet" href="style.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/ol@10.11.0/dist/ol.js"></script>
+  <script defer src="script.js"></script>
   <style>
     .intro p::first-letter {
       color: #254667;
@@ -44,6 +47,13 @@
       </section>
 
       <section>
+        <h2>Кампус на карте</h2>
+        <p>Москва, Покровский бульвар, 11.</p>
+        <div id="campus-map" tabindex="0" aria-label="Карта кампуса ВШЭ на Покровском бульваре"></div>
+        <p><a href="https://www.openstreetmap.org/?mlat=55.754097&amp;mlon=37.649247#map=17/55.754097/37.649247">Открыть в OpenStreetMap</a></p>
+      </section>
+
+      <section>
         <h2>Что я делаю на курсе</h2>
         <ul>
           <li>Смотрю примеры, которые показывает преподаватель.</li>
@@ -63,6 +73,21 @@
           </tbody>
         </table>
       </section>
+
+      <section>
+        <h2>Чат с автором</h2>
+        <p>Спроси про учёбу, корпус или сайт. Это учебный чат, сообщения остаются на странице.</p>
+        <ul id="chat-messages" role="log" aria-label="Сообщения чата"></ul>
+        <form id="chat-form">
+          <fieldset id="chat-controls" disabled>
+            <label for="chat-message">Сообщение</label>
+            <input id="chat-message" type="text" required>
+            <button type="submit">Отправить</button>
+            <button id="voice-button" type="button" aria-describedby="voice-status">Записать голосовое</button>
+          </fieldset>
+        </form>
+        <div id="voice-status" role="status"></div>
+      </section>
     </article>
 
     <aside>
@@ -77,7 +102,7 @@
   <hr>
 
   <footer>
-    <p><small>Домашнее задание № 2 по веб-программированию</small></p>
+    <p><small>Домашнее задание № 3 по веб-программированию</small></p>
   </footer>
 </body>
 </html>
